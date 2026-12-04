@@ -1,70 +1,48 @@
-Urania — Pepper’s Ghost Installation & Documentation
+# Urania — an openly documented, reproducible installation
 
-Everything needed to fabricate, converse, and exhibit the current iteration of the "Ürania Installation".
+**MJ Watz · Interactive interdisciplinary artwork**
 
-Urania is an interdisciplinary installation that combines a Pepper’s Ghost hologram, sculptural regional decopage, and photographic prints to examine artificial intelligence. The project treats AI not as an abstract or immaterial system, but as infrastructure sustained by energy, labor, and attention.
+[Experience the installation](https://mjwatzmedia.github.io/Urania-Installation/) · [Recreate the artwork](https://mjwatzmedia.github.io/Urania-Installation/About/) · [Research and visualizations](https://mjwatzmedia.github.io/Urania-Installation/data-viz/)
 
-What’s Included
+Urania is the character at the center of an interactive installation that combines a smartphone-based Pepper’s Ghost optical illusion, sculptural newspaper collage, photographic prints, laser-cut acrylic and interactive media to examine artificial intelligence as a system sustained by energy, material resources, labor and attention.
 
-Smartphone-compatible Pepper’s Ghost stage
-3D files and build notes for a compact holographic illusion using historical stage techniques.
-→ Illusion Stage/
+The repository is an extension of the artwork itself. Reproducibility is integral to the project: the fabrication process and research are shared so that others can reconstruct, adapt and interpret the installation.
 
-Installation documentation
-Exhibition layout considerations, material decisions, and technical notes for presenting the work in physical space.
-→ About/
+## Experience
 
-Data visualization context
-clippings collage situating AI infrastructure within the local grid.
-→ News-viz/
+1. **Touch me** — touch a smartphone to the NFC tag to open the installation website.
+2. **Play me** — play the [Urania hologram video](https://www.youtube.com/watch?v=MFTqc1H0esw), repeat playback if available and increase screen brightness.
+3. **Insert here** — place the phone face-up inside the stage and align the reflection on the acrylic panel.
 
-Consultation & acknowledgments
-Credits and contextual notes for individuals and institutions consulted during development.
-→ Consultants & Acknowledgments/
+The exhibited iteration uses a smartphone rather than a projector loop or Raspberry Pi playback.
 
-Current Workflow (This Iteration)
+## Recreate
 
-Plaque "Touch" → touch phone to NFC tag > opens the GitHub Pages documentation site with "Urania Hologram" YouTube Video, which a 2nd plaque tells them to "Play",
+- [Build & setup guide](About/index.html) — fabrication, optical alignment and exhibition considerations.
+- [Illusion Stage](Illusion%20Stage/) — stage files and build materials.
+- [Installation components](index.html#installation-components) — monitor, Project Blue neck sculpture, Smear Sites and video prompts.
+- [Research and data visualizations](data-viz/index.html) — regional electricity context and added-load scenarios.
+- [Consultants and acknowledgments](Consultants%20%26%20Acknowledgments/index.html) — guidance and institutional resources.
+- [Download the repository](https://github.com/mjwatzmedia/Urania-Installation/archive/refs/heads/main.zip).
 
-Smartphone placed face-up inside the Pepper’s Ghost stage tray > "Ïnsert" into the slit of the monitor. 
+## Reinterpret
 
-Physical installation → sculptural modge podge assemblage as b ase, photographic prints as religious iconography, and Pepper's Ghost Illusion Monitor that requires direct engagement from the audience.
+Artists, educators and makers are invited to explore and adapt the work within the applicable permissions. Preserve attribution, identify changes, and distinguish your iteration from the original exhibited installation.
 
-⚠️ This iteration does not include a projector loop or teaser video playback.
-All materials in this repository reflect the installation as it currently exists.
+Each recreation may localize the installation: substitute photographs of religious sites for the original Smear Sites diptych, and use local newspaper coverage of data centers and AI infrastructure for the sculptural collage. These substitutions allow the work to respond to its own community while retaining the artistic framework.
 
-About the Project
+## Artistic process and exhibitions
 
-Urania operates at the intersection of speculative fiction, domestic infrastructure, and environmental accounting. The project juxtaposes a holographic AI hologram with grounded, material evidence of extraction — corporate systems rendered through bodies, data, and power dependencies.
+Generative AI was used only to create the frame designs for Smear Sites; the remaining artwork was not AI-generated.
 
-By staging AI within everyday space, the installation asks how technological optimism intersects with scarcity, responsibility, and the lived costs of computation.
+- VARS Research Art Studio, University of Arizona
+- Arizona Master Naturalists Annual Conference, 2025
+- Public digital presentation through GitHub Pages
 
-Future Iterations
+Urania is an evolving artwork. Alternate hologram content, expanded data layers and exhibition formats may be explored in future iterations.
 
-Urania is designed as an evolving installation. Future iterations may introduce new components, reconfigure existing elements, or explore alternate exhibition formats as the project continues to develop.
+## Rights
 
-Potential future directions may include:
+The repository identifies its license as [Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/). This applies to material the artist has the rights to license; third-party materials remain subject to their own rights and applicable exceptions. Recreation and exhibition are noncommercial only; commercial exhibitions are not permitted.
 
-Expanded time-based media elements
-
-Alternative hologram content or interaction models
-
-Additional data layers reflecting changing regional or infrastructural conditions
-
-Any such changes will be documented clearly and versioned within this repository. This README and accompanying materials reflect the current exhibited iteration only.
-
-Purpose of This Repository
-
-This repository serves as a transparent, public-facing record of the project’s development. It is intended to support:
-
-Learning and experimentation with Pepper’s Ghost techniques
-
-Accessible documentation for artists, educators, and makers
-
-Critical engagement with AI as a material, infrastructural system
-
-The documentation prioritizes clarity, reproducibility, and responsible framing over spectacle.
-
-License
-
-Attribution–NonCommercial–ShareAlike 4.0 International
+[More work by MJ Watz](https://youtube.com/mjwatz)
