@@ -96,7 +96,9 @@
     a:hover {
       color: #e3f2fd;
     }
-  </style>
+  nav {display:flex;justify-content:center;gap:.65rem;flex-wrap:wrap;margin-top:1rem} nav a{padding:.4rem .7rem;border:1px solid #454c70;border-radius:8px;text-decoration:none} a:focus-visible{outline:2px solid #90caf9;outline-offset:4px} .urania-video iframe{display:block;width:100%;aspect-ratio:16/9;border:0} .pathways{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}.pathways article{padding:1rem;border:1px solid #333955;border-radius:12px;background:#111520}.pathways h3{margin-top:0}
+</style>
+<meta name="description" content="Urania by MJ Watz: an interactive, reproducible interdisciplinary installation investigating artificial intelligence, resource extraction and optical illusion.">
 </head>
 
 <body>
@@ -105,15 +107,14 @@
     <p class="tagline">
       An interdisciplinary installation using holographic illusion, sculpture, and data visualization
     </p>
-    <p class="top-link">
-      Build & documentation: <a href="About/index.html">view project details →</a>
-    </p>
+    <p class="tagline">An openly documented, reproducible artwork by MJ Watz</p>
+<nav aria-label="Project navigation"><a href="#experience">Experience</a> · <a href="About/index.html">Recreate</a> · <a href="#reinterpret">Reinterpret</a> · <a href="data-viz/index.html">Research</a></nav>
   </header>
 
   <main>
-      <!-- Overview -->
+      
 <section class="section" id="overview">
-  <h2>Overview</h2>
+  <h2>The artwork</h2><p><strong>The repository is an extension of the installation itself.</strong> Urania is designed to be independently recreated, not merely observed. Its public fabrication documentation and research invite artists, educators and communities to reconstruct and reinterpret the work.</p>
   <p>
     This site documents the current iteration of <strong>Urania</strong>, an interdisciplinary installation
     centered on a 3D-printed illusion monitor and paired photographic “smear” prints.
@@ -128,30 +129,12 @@
   </p>
 </section>
 
-    <!--Delete <section class="section" id="overview">
-      <h2>Overview</h2>
-      <p>
-        This site documents the current iteration of <strong>Urania</strong>, an interdisciplinary installation
-        that combines a Pepper’s Ghost hologram, sculptural assemblage, and photographic prints to examine the costs of artificial intelligence.
-      </p>
+    
 
-      <p>
-        Rather than presenting AI as an abstract or immaterial system, the work grounds computation
-        in physical infrastructure, domestic space, and human labor.
-      </p>
-    </section>
-<section class="section" id="urania-help">
-  <h2 style="margin-top:0.5rem;">URANIA_HELP.EXE · Touch → Play → Insert</h2>
+  
+  <section class="section" id="experience"><h2>Experience Urania</h2><p>Audience participation activates the illusion: touch, play, insert.</p><div class="urania-grid">
 
-  <p class="note">
-    Touch your phone to the NFC tag to open this page. Then follow the steps to run the hologram
-    inside the Pepper’s Ghost stage.
-  </p>-->
-
-  <!-- Neon UI cards -->
-  <div class="urania-grid">
-
-    <!-- TOUCH ME -->
+    
     <div class="urania-card urania-cyan">
       <div class="urania-bar">
         <span class="urania-app">URANIA_HELP.EXE</span>
@@ -166,7 +149,7 @@
       <div class="urania-footer">Urania v1.0 | hologram mode: online</div>
     </div>
 
-    <!-- PLAY ME -->
+    
     <div class="urania-card urania-cyan">
       <div class="urania-bar">
         <span class="urania-app">URANIA_HELP.EXE</span>
@@ -188,10 +171,7 @@
       <div class="urania-footer">Urania v1.0 | hologram mode: online</div>
     </div>
 
-  </div>
-
-   <!-- INSERT HERE -->
-    <div class="urania-card urania-pink">
+  <div class="urania-card urania-pink">
       <div class="urania-bar">
         <span class="urania-app">URANIA_HELP.EXE</span>
         <span class="urania-win">▢ ✕</span>
@@ -210,36 +190,20 @@
       <div class="urania-footer">Urania v1.0 | hologram mode: online</div>
     </div>
 
-  <!-- Video (Exhibit Component) -->
-  <div id="hologram-video" class="urania-video-wrap">
+  
+  </div>
+<div id="hologram-video" class="urania-video-wrap">
     <h3 style="margin-bottom:0.35rem;">Hologram Video (Exhibit Component)</h3>
     <p class="note" style="margin-top:0;">
       This video is displayed inside the Pepper’s Ghost stage on a smartphone.
     </p>
- <!doctype html>
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Urania Hologram</title>
-  </head>
-  <body>
-    <h1>Urania Hologram Video</h1>
-    <iframe width="560" height="315"
-      src="https://www.youtube.com/embed/MFTqc1H0esw?si=OkrF2glFY1uKlCka" title="
-      title="Urania hologram video for Pepper’s Ghost stage"
-      frameborder="0"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allowfullscreen>
-    </iframe>
-  </body>
-</html>
+ <div class="urania-video"><iframe src="https://www.youtube.com/embed/MFTqc1H0esw" title="Urania hologram video for the Pepper’s Ghost stage" loading="lazy" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p><a href="https://www.youtube.com/watch?v=MFTqc1H0esw">Open hologram video on YouTube</a></p>
     <p class="note" style="margin-top:0.75rem;">
       Tip: after tapping play, enable looping and keep the screen bright for best hologram visibility.
     </p>
   </div>
 
-  <!-- Urania neon UI styles -->
+  
   <style>
     .urania-grid{
       display:grid;
@@ -333,7 +297,7 @@
     }
   </style>
 </section>
-      <!-- Installation Components -->
+      
     <section class="section" id="installation-components">
   <h2>Installation Components</h2>
   <ul>
@@ -356,7 +320,7 @@
 
     <li>
       <strong>Smear Sites (photographic diptych)</strong><br>
-      Two photographic prints, one of the Prague Castle and the other the Church of St. James in Bruno, printed as digital inkjet on the reverse side
+      Two photographic prints, one of the Prague Castle and the other the Church of St. James in Brno, printed as digital inkjet on the reverse side
       of glossy photo paper and mounted behind a laser-cut acrylic Gothic frame with "AI Generated" stamps. The images are
       partially smeared and distorted, echoing architectural spires while questioning how
       “sacred” spaces —religious, governmental, or technological— can be interpreted through myth-making
@@ -372,36 +336,10 @@
   </ul>
 </section>
 
-    <!-- Delete <section class="section" id="installation-components">
-      <h2>Installation Components</h2>
-      <ul>
-        <li>
-          <strong>Pepper’s Ghost hologram stage</strong><br>
-          A smartphone-based holographic illusion using historical stage techniques
-          to render Urania as a speculative AI figure.
-        </li>
+    
 
-        <li>
-          <strong>Floor-based sculptural assemblage</strong><br>
-          A found-object body constructed from clothing, electronics, cabling, and domestic materials,
-          foregrounding the human cost of corporate computational systems.
-        </li>
-
-        <li>
-          <strong>Photographic prints</strong><br>
-          Large-scale images referencing architectural, ecclesiastical, and infrastructural forms,
-          treating data centers as contemporary sites of faith and extraction.
-        </li>
-
-        <li>
-          <strong>Data visualizations</strong><br>
-          Simplified graphs derived from TEP/TEPC electricity-load data,
-          situating AI infrastructure within Tucson’s regional grid.
-        </li>
-      </ul>
-    </section> -->
-
-    <section class="section" id="documentation">
+    <section class="section" id="reinterpret"><h2>Recreate &amp; reinterpret</h2><p>Knowledge-sharing is part of the artistic process. Explore the fabrication materials, adapt the work under its applicable license, and document your own iteration.</p><div class="pathways"><article><h3>Recreate</h3><p>Fabrication and setup for the exhibited installation.</p><a href="About/index.html">Build &amp; setup guide</a></article><article><h3>Research</h3><p>Regional electricity and infrastructure visualizations.</p><a href="data-viz/index.html">View research</a></article><article><h3>Reinterpret</h3><p>Explore the source repository and share adaptations under the applicable permissions.</p><a href="https://github.com/mjwatzmedia/Urania-Installation">Explore the repository</a></article></div></section>
+<section class="section" id="documentation">
       <h2>Documentation & Replication</h2>
       <p>
         This repository serves as a transparent record of the project’s development.
@@ -444,8 +382,7 @@
   </main>
 
   <footer>
-    Urania Installation · Pepper’s Ghost hologram + sculptural installation ·
-    Attribution–NonCommercial–ShareAlike 4.0 International
-  </footer>
+    Urania Installation · MJ Watz · Pepper’s Ghost optical illusion + sculptural installation ·
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <a href="https://github.com/mjwatzmedia/Urania-Installation">Repository</a></footer>
 </body>
 </html>
